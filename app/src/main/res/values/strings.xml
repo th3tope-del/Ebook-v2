@@ -1,0 +1,78 @@
+git init<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E-Book Library</string>
+    <string name="welcome_title">Welcome to E-Book Library</string>
+    <string name="welcome_subtitle">Discover, organize and read EPUB books with a clean local library experience.</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="auth_title">Login or Register</string>
+    <string name="auth_subtitle">Use a local account stored with Room Database.</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="password_hint">Minimum 6 characters</string>
+
+    <string name="home">Home</string>
+    <string name="favorites">Favorites</string>
+    <string name="profile">Profile</string>
+    <string name="all_genres">All Genres</string>
+    <string name="search_books_hint">Search books by title or author</string>
+    <string name="genre_filter">Genre</string>
+    <string name="no_books_found">No books matched your search.</string>
+    <string name="no_favorites_found">No favorite books yet. Tap the star icon to save one.</string>
+    <string name="books_loading">Loading books from assets…</string>
+
+    <string name="book_details">Book Details</string>
+    <string name="rating_label">Rating</string>
+    <string name="description_label">Description</string>
+    <string name="author_prefix">Author: %1$s</string>
+    <string name="genre_prefix">Genre: %1$s</string>
+    <string name="rating_format">%1$.1f ★</string>
+    <string name="read_now">Read Now</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="opening_book">Opening book…</string>
+    <string name="chapter_indicator">Chapter %1$d of %2$d</string>
+    <string name="chapter_indicator_placeholder">Chapter 0 of 0</string>
+    <string name="previous_chapter">Previous chapter</string>
+    <string name="next_chapter">Next chapter</string>
+
+    <string name="account_settings">Account Settings</string>
+    <string name="reading_activity">Reading Activity</string>
+    <string name="logout">Logout</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="reading_summary">Reading Summary</string>
+    <string name="reading_sessions">Reading sessions: %1$d</string>
+    <string name="books_opened">Distinct books opened: %1$d</string>
+    <string name="favorite_books_count">Favorite books: %1$d</string>
+    <string name="last_book_opened">Last opened book: %1$s</string>
+    <string name="last_opened_time">Last opened at: %1$s</string>
+    <string name="no_last_book">No book opened yet</string>
+
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="name">Name</string>
+    <string name="update_name_title">Update Profile</string>
+    <string name="reading_activity_message">Reading sessions: %1$d\nDistinct books opened: %2$d\nFavorites: %3$d\nLast book: %4$s\nLast opened: %5$s</string>
+
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_email_required">Enter a valid email address.</string>
+    <string name="error_password_required">Password must contain at least 6 characters.</string>
+    <string name="error_name_required">Name cannot be empty.</string>
+    <string name="registration_success">Account created successfully.</string>
+    <string name="login_success">Login successful.</string>
+    <string name="logout_success">You have been logged out.</string>
+    <string name="favorite_added">Book added to favorites.</string>
+    <string name="favorite_removed">Book removed from favorites.</string>
+    <string name="reader_not_available">Unable to open the EPUB reader.</string>
+    <string name="book_not_found">Book not found.</string>
+    <string name="unknown_author">Unknown Author</string>
+    <string name="unknown_genre">General</string>
+    <string name="no_description">No description available for this EPUB.</string>
+    <string name="profile_welcome">Manage your account, reading stats and theme preference.</string>
+
+    <string name="content_description_cover">Book cover</string>
+    <string name="content_description_favorite">Favorite</string>
+    <string name="content_description_profile_avatar">Profile avatar</string>
+</resources>
